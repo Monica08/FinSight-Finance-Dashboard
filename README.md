@@ -1,5 +1,4 @@
 <h1 align="center">
-  <img src="" width="40" style="vertical-align: middle;" />
   FinSight — Finance Dashboard
 </h1>
 
